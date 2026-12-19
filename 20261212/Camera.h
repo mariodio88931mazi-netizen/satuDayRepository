@@ -1,4 +1,7 @@
 #pragma once
-class Camera
-{};
 
+class Camera
+{
+public:
+    void Initialize() const;
+};
